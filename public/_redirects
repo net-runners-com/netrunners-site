@@ -1,0 +1,7 @@
+# Netlify redirects
+# Redirect www to non-www
+https://www.net-runners.com/* https://net-runners.com/:splat 301!
+
+# SPA fallback (with 404 handling)
+/*    /index.html   200
+

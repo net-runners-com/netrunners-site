@@ -1,0 +1,333 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "Creating valuable products with modern technology",
+    "viewProjects": "View Projects",
+    "contact": "Contact Us"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Experience & Skills",
+    "profile": "Profile",
+    "profileDescription": "Web engineer with over 2 years of practical experience in full-stack development. Specialized in web development using PHP (Laravel/FuelPHP), Vue.js, and TypeScript. Proficient in database design/optimization, RESTful API development, and responsive UI implementation. Experienced in large-scale data processing with MySQL and PostgreSQL. Skilled in CI/CD environment setup using Docker and GitLab, as well as server operations and maintenance including SSL certificate management and package updates.",
+    "experience": "Experience",
+    "skills": "Skill Set",
+    "yearsExp": "{{years}} years of experience"
+  },
+  "experience": {
+    "exp1": {
+      "company": "AI-Powered Internal Business Support Service Development",
+      "period": "Apr 2025 - Aug 2025",
+      "description": "Responsible for database design, API development, UI design/development, and functional testing. Experience with PHP8, PostgreSQL16, Docker, GitLab, and Ollama."
+    },
+    "exp2": {
+      "company": "Voice-to-Text Communication Service Development",
+      "period": "Jul 2023 - Mar 2025",
+      "description": "Responsible for design, coding, maintenance, and operations. Handled database design, API development, UI design/development, client support, database maintenance (character encoding changes), server maintenance (SSL certificate renewal, package updates), functional testing, and log collection. Used PHP7/8, MySQL5.6/8, Laravel, Vue.js, FuelPHP, Redmine, IDCFCloud, and Mackerel."
+    },
+    "exp3": {
+      "company": "Voice SNS Web Development",
+      "period": "Apr 2023 - Jun 2023",
+      "description": "Responsible for design and coding. Handled database table design and API development. Used PHP8, MySQL8, and Laravel."
+    }
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "What We Offer",
+    "features": "Services Provided",
+    "technologies": "Related Technologies",
+    "service1": {
+      "title": "Web Application Development",
+      "description": "Design and development of web applications using modern technology stack",
+      "features": {
+        "1": "Frontend development using Vue.js/TypeScript",
+        "2": "Backend development with PHP/Laravel",
+        "3": "RESTful API design and development",
+        "4": "Database design and optimization",
+        "5": "CI/CD setup using Docker/GitLab",
+        "6": "Server operations and maintenance"
+      },
+      "technologies": {
+        "1": "Vue.js",
+        "2": "TypeScript",
+        "3": "PHP",
+        "4": "Laravel",
+        "5": "MySQL",
+        "6": "PostgreSQL",
+        "7": "Docker",
+        "8": "GitLab"
+      }
+    },
+    "service2": {
+      "title": "Mobile App Development",
+      "description": "Total support from planning to development and release of iOS/Android apps",
+      "features": {
+        "1": "Cross-platform development with React Native",
+        "2": "Native app development (Swift/Kotlin)",
+        "3": "UI/UX design",
+        "4": "App store submission support",
+        "5": "Push notification implementation",
+        "6": "Continuous maintenance"
+      },
+      "technologies": {
+        "1": "React Native",
+        "2": "Expo",
+        "3": "Swift",
+        "4": "Kotlin",
+        "5": "Firebase",
+        "6": "iOS SDK",
+        "7": "Android SDK"
+      }
+    },
+    "service3": {
+      "title": "Technical Consulting",
+      "description": "Advice on system architecture design and technology selection",
+      "features": {
+        "1": "System architecture design",
+        "2": "Technology stack selection advice",
+        "3": "Code review and quality improvement proposals",
+        "4": "Performance optimization",
+        "5": "Security audit",
+        "6": "Team development process improvement"
+      },
+      "technologies": {
+        "1": "Architecture Design",
+        "2": "Best Practices",
+        "3": "Security",
+        "4": "Performance",
+        "5": "Agile Development"
+      }
+    },
+    "service4": {
+      "title": "System Maintenance & Operations",
+      "description": "Support for maintenance, operation, and feature additions to existing systems",
+      "features": {
+        "1": "Regular system maintenance",
+        "2": "Bug fixes and incident response",
+        "3": "Feature additions and improvements",
+        "4": "Performance monitoring",
+        "5": "Security updates",
+        "6": "Technical documentation maintenance"
+      },
+      "technologies": {
+        "1": "Various Programming Languages",
+        "2": "Cloud Services",
+        "3": "Monitoring Tools",
+        "4": "CI/CD"
+      }
+    }
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Past Projects",
+    "comingSoon": "Coming Soon",
+    "comingSoonMessage": "Currently in preparation.",
+    "all": "All",
+    "category": {
+      "web": "Web App",
+      "mobile": "Mobile App",
+      "software": "Software",
+      "consulting": "Consulting"
+    },
+    "status": {
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "maintenance": "Maintenance"
+    },
+    "details": {
+      "duration": "Development Period",
+      "role": "Role",
+      "highlights": "Key Achievements",
+      "technologies": "Technologies Used",
+      "viewSite": "View Site",
+      "viewGithub": "GitHub",
+      "previousImage": "Previous image",
+      "nextImage": "Next image",
+      "goToImage": "Go to image"
+    },
+    "project1": {
+      "title": "E-Commerce Site Development Project",
+      "description": "Full-stack e-commerce site development for major retail company",
+      "longDescription": "Large-scale e-commerce site development project using React and Node.js.\nAdopted microservices architecture to achieve high scalability.\nResponsible for payment system integration, inventory management system integration, and recommendation feature implementation.",
+      "duration": "6 months",
+      "role": "Full Stack Developer / Tech Lead",
+      "highlights": {
+        "1": "Scalable architecture design processing 1 million PV per month",
+        "2": "Improved page load speed by 40% (Lighthouse Score 95)",
+        "3": "Increased conversion rate by 25%",
+        "4": "Improved development efficiency through CI/CD pipeline construction"
+      },
+      "technologies": {
+        "1": "React",
+        "2": "TypeScript",
+        "3": "Node.js",
+        "4": "Express",
+        "5": "PostgreSQL",
+        "6": "Redis",
+        "7": "Docker",
+        "8": "AWS",
+        "9": "Stripe"
+      }
+    },
+    "project2": {
+      "title": "Business Management SaaS Development",
+      "description": "Business management system (SaaS) for SMEs",
+      "longDescription": "Development of SaaS platform integrating project management, task management, and time tracking.\nImplemented real-time synchronization using Firebase to facilitate team collaboration.\nPWA-enabled for partial offline functionality.",
+      "duration": "8 months",
+      "role": "Frontend Development Lead",
+      "highlights": {
+        "1": "Improved UX through real-time synchronization",
+        "2": "Adopted by over 100 companies",
+        "3": "User satisfaction over 90% (NPS survey)",
+        "4": "Offline functionality through PWA implementation"
+      },
+      "technologies": {
+        "1": "React",
+        "2": "TypeScript",
+        "3": "Firebase",
+        "4": "Cloud Functions",
+        "5": "Firestore",
+        "6": "Material-UI"
+      }
+    },
+    "project3": {
+      "title": "AI Chatbot Development",
+      "description": "AI chatbot system for customer support",
+      "longDescription": "Development of AI chatbot utilizing natural language processing.\nIntegrated OpenAI API to automate customer support.\nAdmin panel enables conversation history analysis and FAQ management.\nMulti-language support for Japanese and English inquiries.",
+      "duration": "4 months",
+      "role": "Full Stack Developer",
+      "highlights": {
+        "1": "Reduced customer response time by 60%",
+        "2": "85% inquiry resolution rate",
+        "3": "Multi-language support (Japanese/English)",
+        "4": "Improved accuracy through learning (5% monthly improvement)"
+      },
+      "technologies": {
+        "1": "Python",
+        "2": "FastAPI",
+        "3": "OpenAI API",
+        "4": "React",
+        "5": "MongoDB",
+        "6": "Redis",
+        "7": "Docker"
+      }
+    },
+    "project4": {
+      "title": "Mobile App Development",
+      "description": "Fitness tracking app",
+      "longDescription": "Cross-platform fitness app development using React Native.\nImplemented wearable device integration and automatic exercise tracking.\nSocial features support motivation maintenance by sharing goals with friends.",
+      "duration": "5 months",
+      "role": "Mobile App Developer",
+      "highlights": {
+        "1": "Simultaneous iOS/Android release",
+        "2": "App Store rating 4.8/5.0",
+        "3": "50,000+ downloads",
+        "4": "Support for 5 wearable devices (Apple Watch, Fitbit, etc.)"
+      },
+      "technologies": {
+        "1": "React Native",
+        "2": "TypeScript",
+        "3": "Expo",
+        "4": "Firebase",
+        "5": "React Navigation",
+        "6": "HealthKit",
+        "7": "Google Fit"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Feel free to reach out",
+    "email": "Email Address",
+    "availability": "Availability",
+    "weekdays": "Weekdays: 9:00 - 18:00",
+    "holidays": "Holidays: Please inquire",
+    "responseTime": "* We typically respond within 24 hours",
+    "form": {
+      "title": "Contact Form",
+      "name": "Name",
+      "email": "Email Address",
+      "company": "Company",
+      "phone": "Phone Number",
+      "phoneHelp": "* Please enter without hyphens (e.g., 09012345678)",
+      "inquiryType": "Inquiry Type",
+      "timeline": "Desired Timeline",
+      "message": "Message",
+      "namePlaceholder": "Taro Yamada",
+      "emailPlaceholder": "example@company.com",
+      "companyPlaceholder": "ABC Company Inc.",
+      "phonePlaceholder": "09012345678",
+      "timelinePlaceholder": "e.g., By end of June 2024",
+      "messagePlaceholder": "Please describe your project details and requirements",
+      "required": "*",
+      "submit": "Submit",
+      "submitting": "Submitting...",
+      "waitMessage": "Please wait before resubmitting",
+      "rateLimitError": "Too many submissions. Please try again after {{seconds}} seconds.",
+      "success": "Thank you for your inquiry!",
+      "successMessage": "We will review your message and respond within 24 hours.",
+      "inquiryTypes": {
+        "project": "Project Request",
+        "consulting": "Consulting",
+        "collaboration": "Collaboration Proposal",
+        "other": "Other"
+      },
+      "validation": {
+        "nameRequired": "Please enter your name",
+        "emailRequired": "Please enter your email address",
+        "emailInvalid": "Please enter a valid email address",
+        "phoneRequired": "Please enter your phone number",
+        "phoneInvalid": "Please enter numbers only",
+        "phoneLength": "Please enter a valid phone number (10-11 digits)",
+        "messageRequired": "Please enter your message",
+        "messageMinLength": "Please enter at least 10 characters"
+      }
+    }
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "connect": "Connect",
+    "copyright": "© {{year}} NetRunners. All rights reserved."
+  },
+  "error": {
+    "backToHome": "Back to Home",
+    "400": {
+      "title": "Bad Request",
+      "message": "The request is invalid. Please check the URL and parameters."
+    },
+    "401": {
+      "title": "Authentication Required",
+      "message": "You need to be authenticated to access this page."
+    },
+    "403": {
+      "title": "Access Denied",
+      "message": "You don't have permission to access this page."
+    },
+    "404": {
+      "title": "Page Not Found",
+      "message": "The page you are looking for might have been moved or deleted. Please check the URL."
+    },
+    "500": {
+      "title": "Server Error",
+      "message": "A server error has occurred. Please try again later."
+    },
+    "502": {
+      "title": "Bad Gateway",
+      "message": "The server is temporarily unavailable."
+    },
+    "503": {
+      "title": "Service Unavailable",
+      "message": "The service is currently under maintenance. Please try again later."
+    },
+    "default": {
+      "title": "An Error Occurred",
+      "message": "An error has occurred."
+    }
+  }
+}

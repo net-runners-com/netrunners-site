@@ -1,0 +1,333 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "モダンな技術で価値あるプロダクトを創造",
+    "viewProjects": "プロジェクトを見る",
+    "contact": "お問い合わせ"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "経験とスキル",
+    "profile": "プロフィール",
+    "profileDescription": "2年以上の実務経験を持つWebエンジニア。バックエンドからフロントエンドまでフルスタックで開発を担当し、特にPHP（Laravel/FuelPHP）、Vue.js、TypeScriptを用いたWeb開発に精通。データベース設計・最適化、RESTful API開発、レスポンシブUI実装を得意とし、MySQL、PostgreSQLでの大規模データ処理経験あり。Docker・GitLabを活用したCI/CD環境構築、SSL証明書更新やパッケージ管理などのサーバー運用・保守にも精通しています。",
+    "experience": "経歴",
+    "skills": "スキルセット",
+    "yearsExp": "{{years}}年の経験"
+  },
+  "experience": {
+    "exp1": {
+      "company": "社内業務改善サポートAIサービス開発",
+      "period": "2025年4月 - 2025年8月",
+      "description": "DB設計、API作成、画面設計・作成、機能テストを担当。PHP8、PostgreSQL16、Docker、GitLab、Ollamaを使用した開発を経験。"
+    },
+    "exp2": {
+      "company": "音声文字化コミュニケーションサービス開発",
+      "period": "2023年7月 - 2025年3月",
+      "description": "設計、コーディング、保守・運用を担当。DB設計、API作成、画面設計・作成に加え、クライアント対応、DBメンテナンス（文字コード変更）、サーバーメンテナンス（SSL証明書更新、パッケージ更新）、機能テスト・ログ収集を実施。PHP7/8、MySQL5.6/8、Laravel、Vue.js、FuelPHP、Redmine、IDCFCloud、Mackerelを使用。"
+    },
+    "exp3": {
+      "company": "音声SNS Web開発",
+      "period": "2023年4月 - 2023年6月",
+      "description": "設計、コーディングを担当。データベーステーブルの設計、API作成を実施。PHP8、MySQL8、Laravelを使用。"
+    }
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "提供サービス",
+    "features": "提供内容",
+    "technologies": "関連技術",
+    "service1": {
+      "title": "Webアプリケーション開発",
+      "description": "モダンな技術スタックを使用したWebアプリケーションの設計・開発",
+      "features": {
+        "1": "Vue.js/TypeScriptを使用したフロントエンド開発",
+        "2": "PHP/Laravelによるバックエンド開発",
+        "3": "RESTful API設計・開発",
+        "4": "データベース設計・最適化",
+        "5": "Docker/GitLabを使用したCI/CD構築",
+        "6": "サーバー運用・保守"
+      },
+      "technologies": {
+        "1": "Vue.js",
+        "2": "TypeScript",
+        "3": "PHP",
+        "4": "Laravel",
+        "5": "MySQL",
+        "6": "PostgreSQL",
+        "7": "Docker",
+        "8": "GitLab"
+      }
+    },
+    "service2": {
+      "title": "モバイルアプリ開発",
+      "description": "iOS/Androidアプリの企画から開発、リリースまでトータルサポート",
+      "features": {
+        "1": "React Nativeによるクロスプラットフォーム開発",
+        "2": "ネイティブアプリ開発（Swift/Kotlin）",
+        "3": "UI/UX設計",
+        "4": "アプリストア申請サポート",
+        "5": "プッシュ通知実装",
+        "6": "継続的なメンテナンス"
+      },
+      "technologies": {
+        "1": "React Native",
+        "2": "Expo",
+        "3": "Swift",
+        "4": "Kotlin",
+        "5": "Firebase",
+        "6": "iOS SDK",
+        "7": "Android SDK"
+      }
+    },
+    "service3": {
+      "title": "技術コンサルティング",
+      "description": "システムアーキテクチャ設計や技術選定のアドバイス",
+      "features": {
+        "1": "システムアーキテクチャ設計",
+        "2": "技術スタック選定アドバイス",
+        "3": "コードレビュー・品質改善提案",
+        "4": "パフォーマンス最適化",
+        "5": "セキュリティ監査",
+        "6": "チーム開発プロセス改善"
+      },
+      "technologies": {
+        "1": "アーキテクチャ設計",
+        "2": "ベストプラクティス",
+        "3": "セキュリティ",
+        "4": "パフォーマンス",
+        "5": "アジャイル開発"
+      }
+    },
+    "service4": {
+      "title": "システム保守・運用",
+      "description": "既存システムの保守、運用、機能追加をサポート",
+      "features": {
+        "1": "定期的なシステムメンテナンス",
+        "2": "バグ修正・障害対応",
+        "3": "機能追加・改善",
+        "4": "パフォーマンス監視",
+        "5": "セキュリティアップデート",
+        "6": "技術ドキュメント整備"
+      },
+      "technologies": {
+        "1": "各種プログラミング言語",
+        "2": "クラウドサービス",
+        "3": "監視ツール",
+        "4": "CI/CD"
+      }
+    }
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "これまでの実績",
+    "comingSoon": "Coming Soon",
+    "comingSoonMessage": "現在準備中です。",
+    "all": "すべて",
+    "category": {
+      "web": "Webアプリ",
+      "mobile": "モバイルアプリ",
+      "software": "ソフトウェア",
+      "consulting": "コンサルティング"
+    },
+    "status": {
+      "completed": "完了",
+      "inProgress": "進行中",
+      "maintenance": "保守運用中"
+    },
+    "details": {
+      "duration": "開発期間",
+      "role": "担当役割",
+      "highlights": "主な成果",
+      "technologies": "使用技術",
+      "viewSite": "サイトを見る",
+      "viewGithub": "GitHub",
+      "previousImage": "前の画像",
+      "nextImage": "次の画像",
+      "goToImage": "画像"
+    },
+    "project1": {
+      "title": "ECサイト構築プロジェクト",
+      "description": "大手小売企業向けのフルスタックECサイト開発",
+      "longDescription": "ReactとNode.jsを使用した大規模ECサイトの開発プロジェクト。\nマイクロサービスアーキテクチャを採用し、高いスケーラビリティを実現。\n決済システムの統合、在庫管理システムとの連携、レコメンデーション機能の実装を担当。",
+      "duration": "6ヶ月",
+      "role": "フルスタック開発者・技術リード",
+      "highlights": {
+        "1": "月間100万PVを処理するスケーラブルなアーキテクチャ設計",
+        "2": "ページ読み込み速度を40%改善（Lighthouse Score 95点達成）",
+        "3": "コンバージョン率を25%向上",
+        "4": "CI/CDパイプラインの構築による開発効率化"
+      },
+      "technologies": {
+        "1": "React",
+        "2": "TypeScript",
+        "3": "Node.js",
+        "4": "Express",
+        "5": "PostgreSQL",
+        "6": "Redis",
+        "7": "Docker",
+        "8": "AWS",
+        "9": "Stripe"
+      }
+    },
+    "project2": {
+      "title": "業務管理SaaS開発",
+      "description": "中小企業向けの業務管理システム（SaaS）",
+      "longDescription": "プロジェクト管理、タスク管理、タイムトラッキングを統合したSaaSプラットフォームの開発。\nFirebaseを使用したリアルタイム同期機能を実装し、チームコラボレーションを促進。\nPWA対応により、オフライン環境でも一部機能が利用可能。",
+      "duration": "8ヶ月",
+      "role": "フロントエンド開発リード",
+      "highlights": {
+        "1": "リアルタイム同期によるUX向上",
+        "2": "100社以上の導入実績",
+        "3": "ユーザー満足度90%以上（NPS調査）",
+        "4": "PWA対応によるオフライン機能実装"
+      },
+      "technologies": {
+        "1": "React",
+        "2": "TypeScript",
+        "3": "Firebase",
+        "4": "Cloud Functions",
+        "5": "Firestore",
+        "6": "Material-UI"
+      }
+    },
+    "project3": {
+      "title": "AIチャットボット開発",
+      "description": "カスタマーサポート向けAIチャットボットシステム",
+      "longDescription": "自然言語処理を活用したAIチャットボットの開発。\nOpenAI APIを統合し、顧客対応の自動化を実現。\n管理画面では会話履歴の分析やFAQの管理が可能。\n多言語対応により、日本語・英語の問い合わせに対応。",
+      "duration": "4ヶ月",
+      "role": "フルスタック開発者",
+      "highlights": {
+        "1": "顧客対応時間を60%削減",
+        "2": "問い合わせ解決率85%",
+        "3": "多言語対応（日本語・英語）",
+        "4": "学習機能による精度向上（月次で5%改善）"
+      },
+      "technologies": {
+        "1": "Python",
+        "2": "FastAPI",
+        "3": "OpenAI API",
+        "4": "React",
+        "5": "MongoDB",
+        "6": "Redis",
+        "7": "Docker"
+      }
+    },
+    "project4": {
+      "title": "モバイルアプリ開発",
+      "description": "フィットネストラッキングアプリ",
+      "longDescription": "React Nativeを使用したクロスプラットフォームのフィットネスアプリ開発。\nウェアラブルデバイスとの連携、運動記録の自動トラッキング機能を実装。\nソーシャル機能により、友人と目標を共有してモチベーション維持をサポート。",
+      "duration": "5ヶ月",
+      "role": "モバイルアプリ開発者",
+      "highlights": {
+        "1": "iOS/Android同時リリース",
+        "2": "App Store評価4.8/5.0",
+        "3": "ダウンロード数50,000+",
+        "4": "ウェアラブルデバイス5種類対応（Apple Watch、Fitbitなど）"
+      },
+      "technologies": {
+        "1": "React Native",
+        "2": "TypeScript",
+        "3": "Expo",
+        "4": "Firebase",
+        "5": "React Navigation",
+        "6": "HealthKit",
+        "7": "Google Fit"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "お気軽にご連絡ください",
+    "email": "メールアドレス",
+    "availability": "対応可能時間",
+    "weekdays": "平日: 9:00 - 18:00",
+    "holidays": "休日: お問い合わせください",
+    "responseTime": "※ 通常24時間以内に返信いたします",
+    "form": {
+      "title": "お問い合わせフォーム",
+      "name": "お名前",
+      "email": "メールアドレス",
+      "company": "会社名",
+      "phone": "電話番号",
+      "phoneHelp": "※ ハイフンなしで入力してください（例: 09012345678）",
+      "inquiryType": "お問い合わせ種別",
+      "timeline": "希望納期",
+      "message": "お問い合わせ内容",
+      "namePlaceholder": "山田 太郎",
+      "emailPlaceholder": "example@company.com",
+      "companyPlaceholder": "株式会社〇〇",
+      "phonePlaceholder": "09012345678",
+      "timelinePlaceholder": "例: 2024年6月末まで",
+      "messagePlaceholder": "プロジェクトの詳細、ご要望などをご記入ください",
+      "required": "*",
+      "submit": "送信する",
+      "submitting": "送信中...",
+      "waitMessage": "再送信まで待機中",
+      "rateLimitError": "送信間隔が短すぎます。{{seconds}}秒後に再度お試しください。",
+      "success": "お問い合わせありがとうございます！",
+      "successMessage": "内容を確認の上、24時間以内にご返信いたします。",
+      "inquiryTypes": {
+        "project": "プロジェクト依頼",
+        "consulting": "コンサルティング",
+        "collaboration": "協業提案",
+        "other": "その他"
+      },
+      "validation": {
+        "nameRequired": "お名前を入力してください",
+        "emailRequired": "メールアドレスを入力してください",
+        "emailInvalid": "正しいメールアドレスを入力してください",
+        "phoneRequired": "電話番号を入力してください",
+        "phoneInvalid": "電話番号は数字のみで入力してください",
+        "phoneLength": "正しい電話番号を入力してください（10〜11桁）",
+        "messageRequired": "お問い合わせ内容を入力してください",
+        "messageMinLength": "10文字以上入力してください"
+      }
+    }
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "connect": "Connect",
+    "copyright": "© {{year}} NetRunners. All rights reserved."
+  },
+  "error": {
+    "backToHome": "ホームに戻る",
+    "400": {
+      "title": "不正なリクエスト",
+      "message": "リクエストが無効です。URLやパラメータをご確認ください。"
+    },
+    "401": {
+      "title": "認証が必要です",
+      "message": "このページにアクセスするには認証が必要です。"
+    },
+    "403": {
+      "title": "アクセスが拒否されました",
+      "message": "このページへのアクセス権限がありません。"
+    },
+    "404": {
+      "title": "ページが見つかりません",
+      "message": "お探しのページは移動または削除された可能性があります。URLをご確認ください。"
+    },
+    "500": {
+      "title": "サーバーエラー",
+      "message": "サーバーで問題が発生しました。しばらくしてから再度お試しください。"
+    },
+    "502": {
+      "title": "Bad Gateway",
+      "message": "サーバーが一時的に利用できません。"
+    },
+    "503": {
+      "title": "サービス利用不可",
+      "message": "現在メンテナンス中です。しばらくしてから再度お試しください。"
+    },
+    "default": {
+      "title": "エラーが発生しました",
+      "message": "エラーが発生しました。"
+    }
+  }
+}
